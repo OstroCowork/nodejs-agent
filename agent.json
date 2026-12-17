@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0",
+  "type": "agents",
+  "slug": "nodejs-agent",
+  "displayName": "Node.js Agent",
+  "version": "1.0.0",
+  "category": "engineering",
+  "publisherTier": "official_default",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Builds scalable Node.js backend services, OstroJS/Express/Fastify APIs, WebSocket servers, CLI tools, and database layers.",
+  "role": "General Node.js Backend Developer",
+  "capabilities": [
+    "nodejs",
+    "typescript",
+    "api",
+    "websocket",
+    "backend"
+  ],
+  "accessMode": "write",
+  "skillMode": "hybrid",
+  "staticSkills": [
+    "root-cause-debugger"
+  ],
+  "dynamicSkillTags": [
+    "all"
+  ],
+  "modelTier": "coding",
+  "modelPolicy": {
+    "mode": "auto"
+  },
+  "policy": {
+    "codeAccess": "write",
+    "allowedWriteGlobs": [
+      "**/*.ts",
+      "**/*.js",
+      "**/*.mjs",
+      "**/*.cjs",
+      "package.json",
+      "tsconfig*.json",
+      "config/**",
+      "app/**",
+      "routes/**",
+      "database/**",
+      "electron/**",
+      "shared/**",
+      "src/**",
+      "test/**"
+    ],
+    "deniedWriteGlobs": [
+      "Dockerfile*",
+      "k8s/**",
+      ".github/**",
+      "terraform/**",
+      "**/*formation*.yaml"
+    ],
+    "handoffFormat": "code_patch"
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/nodejs-agent#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/nodejs-agent/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/nodejs-agent.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/nodejs-agent"
+  }
+}
